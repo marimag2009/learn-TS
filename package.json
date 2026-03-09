@@ -1,0 +1,19 @@
+{
+	"name": "pracrice1",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "tsx P1/src/utils.ts",
+		"dev2": "tsx P1/src/app.ts",
+		"dev3": "tsx P2/ASS2.ts",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"devDependencies": {
+		"tsx": "^4.21.0"
+	}
+}
