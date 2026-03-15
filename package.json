@@ -7,6 +7,8 @@
 		"dev": "tsx P1/src/utils.ts",
 		"dev2": "tsx P1/src/app.ts",
 		"dev3": "tsx P2/ASS2.ts",
+		"dev4": "tsx P3/P3.ts",
+		"dev5": "tsx p4/Solution.ts",
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
 	"keywords": [],
